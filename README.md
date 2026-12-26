@@ -3,10 +3,11 @@
 </div>
 
 <p align="center">
-  <a href="https://pelagos-ocean-atlas.pages.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-PELAGOS_3D_ATLAS-00F0FF?style=for-the-badge&logo=cloudflarepages&logoColor=050811&labelColor=0B1324" alt="PELAGOS 3D Atlas" /></a>
-  <a href="https://sea-different-nexus.pages.dev"><img src="https://img.shields.io/badge/SHOWCASE-SEA_DIFFERENT_NEXUS-38BDF8?style=for-the-badge&logo=vercel&logoColor=050811&labelColor=0B1324" alt="Sea Different Nexus" /></a>
-  <a href="https://liutianbabushuijue-web.github.io/haida-paper-coast-play/"><img src="https://img.shields.io/badge/WEB3D-CHASING_TIDES-10B981?style=for-the-badge&logo=webgl&logoColor=050811&labelColor=0B1324" alt="Chasing Tides Sandbox" /></a>
-  <a href="mailto:1431210962@qq.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL_ME-A5B4FC?style=for-the-badge&logo=maildotru&logoColor=050811&labelColor=0B1324" alt="Email" /></a>
+  <a href="https://pelagos-ocean-atlas.pages.dev"><img src="https://img.shields.io/badge/LIVE-PELAGOS_3D-0E7490?style=for-the-badge&logo=cloudflarepages&logoColor=FFFFFF&labelColor=0B1324" alt="PELAGOS 3D Atlas" /></a>
+  <a href="https://sea-different-nexus.pages.dev"><img src="https://img.shields.io/badge/ORG-SEA_DIFFERENT-0369A1?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0B1324" alt="Sea Different Nexus" /></a>
+  <a href="https://liutianbabushuijue-web.github.io/haida-paper-coast-play/"><img src="https://img.shields.io/badge/WEB3D-CHASING_TIDES-047857?style=for-the-badge&logo=webgl&logoColor=FFFFFF&labelColor=0B1324" alt="Chasing Tides Sandbox" /></a>
+  <a href="https://orcid.org/0009-0001-4250-5977"><img src="https://img.shields.io/badge/ORCID-0009--0001--4250--5977-374151?style=for-the-badge&logo=orcid&logoColor=A6CE39&labelColor=0B1324" alt="ORCID" /></a>
+  <a href="mailto:1431210962@qq.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-4338CA?style=for-the-badge&logo=maildotru&logoColor=FFFFFF&labelColor=0B1324" alt="Email" /></a>
 </p>
 
 <br/>
@@ -60,16 +61,16 @@
 ```toml
 # stack.toml — Production Tooling & Domains
 [ai_and_agents]
-focus      = ["Enterprise AI Workflows", "Multimodal VLM", "Agent Guardrails", "Prompt/Eval Ops"]
-models     = ["Gemini API", "Claude Code Skills", "Qwen (DashScope)", "Deterministic Rule Engines"]
+focus   = ["Enterprise AI Workflows", "Multimodal VLM", "Agent Guardrails"]
+models  = ["Gemini API", "Claude Code Skills", "Qwen", "Deterministic Rules"]
 
 [engineering]
-languages  = ["TypeScript", "JavaScript (Node 24)", "Python 3.12", "SQL"]
-frameworks = ["FastAPI", "SQLAlchemy", "WebGL / Web3D", "WeChat Mini-Program"]
-infra      = ["Cloudflare Pages & Workers", "GitHub Actions CI/CD", "PostgreSQL 17", "MySQL 8.4"]
+langs   = ["TypeScript", "JavaScript (Node 24)", "Python 3.12", "SQL"]
+stacks  = ["FastAPI", "SQLAlchemy", "WebGL / Web3D", "WeChat Mini-Program"]
+infra   = ["Cloudflare Pages/Workers", "GitHub Actions", "PostgreSQL 17"]
 
 [domain_edge]
-verticals  = ["Marine Science & NOAA Datasets", "Seafood Supply Chain Pricing", "EdTech & Science IP"]
+focus   = ["NOAA Marine Datasets", "Seafood Pricing Oracles", "Science IP"]
 ```
 
 ---
