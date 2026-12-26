@@ -1,37 +1,110 @@
-# 你好，我是刘子乐（Zile Liu）
+<div align="center">
+  <img src="./assets/hero-terminal.svg" alt="Zile Liu // AI x Ocean Architect" width="100%" />
+</div>
 
-**跨界产品与项目操盘手 ｜ AI × 海洋创新主理人 ｜ 中国海洋大学 2027 届本科**
+<p align="center">
+  <a href="https://pelagos-ocean-atlas.pages.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-PELAGOS_3D_ATLAS-00F0FF?style=for-the-badge&logo=cloudflarepages&logoColor=050811&labelColor=0B1324" alt="PELAGOS 3D Atlas" /></a>
+  <a href="https://sea-different-nexus.pages.dev"><img src="https://img.shields.io/badge/SHOWCASE-SEA_DIFFERENT_NEXUS-38BDF8?style=for-the-badge&logo=vercel&logoColor=050811&labelColor=0B1324" alt="Sea Different Nexus" /></a>
+  <a href="https://liutianbabushuijue-web.github.io/haida-paper-coast-play/"><img src="https://img.shields.io/badge/WEB3D-CHASING_TIDES-10B981?style=for-the-badge&logo=webgl&logoColor=050811&labelColor=0B1324" alt="Chasing Tides Sandbox" /></a>
+  <a href="mailto:1431210962@qq.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL_ME-A5B4FC?style=for-the-badge&logo=maildotru&logoColor=050811&labelColor=0B1324" alt="Email" /></a>
+</p>
 
-海洋科学（中外合作办学）背景的 00 后实干型项目主理人，「蓝色青年行动」发起人。长期聚焦 **AI 素质教育、Web 3D 科学交互与青年创新生态**，擅长把专业海洋与科学内容转化为可体验的产品、可落地的课程服务与高审美传播作品。
+<br/>
 
----
+```text
+> WHOAMI
+  Zile Liu (刘子乐) — B.Sc. Marine Science @ Ocean University of China ('27)
+  Founder @ Sea Different Action (蓝色青年行动) · UN Ocean Decade Ambassador ('26)
 
-## 在线作品与项目传送门（Live Demos）
+> MISSION
+  Bridging Enterprise AI engineering, scientific data visualization, and real-world
+  commercial execution — turning complex domain problems into deterministic, shippable products.
+```
 
-| 项目 | 亮点简介 | 直达链接 |
-| :--- | :--- | :--- |
-| **《蓝色星球 · 海洋图谱》（PELAGOS）** | 浏览器端 3D 全球海洋交互观测站：整合 NOAA WOA23 155 万+ 温盐格点、145 篇海洋知识库、294 个海域检索、20 篇配图手记与每日海洋日报自动巡航，配套 Blender 轨道晨光片头 | [pelagos-ocean-atlas.pages.dev ↗](https://pelagos-ocean-atlas.pages.dev) |
-| **「蓝色青年行动」品牌数字展厅** | 20 人跨学科青年团队官网与案例总馆，集中展示远洋科考船 3D 展陈重建、追潮记、海客松、商业合作能力矩阵与联合国“海洋十年”大会发言档案 | [sea-different-nexus.pages.dev ↗](https://sea-different-nexus.pages.dev) |
-| **《拾光海岸 · 追潮记》Web 3D 沙盒** | 免安装即点即玩的 3D 海岸潮汐互动沙盒，集成 26 组环境交互音效与 24 幅无损海岸生物图鉴，直接服务课堂与科普场馆演示 | [在线体验 ↗](https://liutianbabushuijue-web.github.io/haida-paper-coast-play/) · [仓库](https://github.com/liutianbabushuijue-web/haida-paper-coast-play) |
-| **首届 48H「AI 海客松」影片交付站** | 中国海洋大学 AI × 海洋创客赛预热与交付站，沉淀全流程自制的叙事电影预告片、公众号动图与系列海报视觉库 | [haikeathon-ep01.pages.dev ↗](https://haikeathon-ep01.pages.dev) |
-| **《交付判断》开源 AI Agent Skill** | 针对职场汇报痛点设计的轮盘追问式 AI 决策教练（`report-to-boss` v2.0），协助使用者厘清事实依据与兜底方案，配套 45 秒纯代码生成竖屏宣传片 | [GitHub 仓库 ↗](https://github.com/liutianbabushuijue-web/report-to-boss) |
-| **Ocean Pool · 海洋日报数据源** | 持续自动采集的公开海洋动态数据池，直接驱动《蓝色星球 · 海洋图谱》每日海洋日报巡航模块 | [GitHub 仓库 ↗](https://github.com/liutianbabushuijue-web/ocean-pool) |
-
----
-
-## 核心生态与商业协作方向
-
-- **「蓝色青年行动」& 青岛瞬汐教育科技（筹）｜创始人・项目总负责**
-  组建并带领 20 人跨学科青年团队（联动中国海洋大学 5 大校级社团骨干），打造原创海洋 IP「泡泡」与 *Sea different.* 视觉体系；深入上海普陀社区与广西涠洲岛开展一线科普调研（270+ 有效问卷、覆盖 300+ 人次），沉淀 4 套分龄课程、3 册海岸研学手册与《追潮记》小程序，并推进学校/场馆/企业 CSR 商业化交付与孵化入驻。
-- **有斯公益（Global Youth Philanthropy, GYP）｜海洋与 AI 青年项目合作主理**
-  依托有斯 3A 公益平台及在 COP31 联合发起的<strong>全球青年气候行动网络（GYCAN）</strong>国际生态，推进蓝色青年行动与平台的双轨协同；完成运营调研与 9 大业务线产品地图，主导设计《一瓶海水的旅行》3 周高中生数字科考导览课与 L1–L3 分级 AI × 海洋项目制孵化体系。
-- **「深蓝百万里」（Deep Blue Voyager · 联合国“海洋十年”贡献行动）｜2026 科普传播使者**
-  个人获评年度「科普传播使者」，所带团队获评「科普传播军团」；参与「深蓝领航」共创平台原型建设、远洋科考船 3D 展陈重建（9 机位 4K 图册 + 360° 全景），并牵头策划首届 48H「AI 海客松」。
+<div align="center">
+  <img src="./assets/telemetry-metrics.svg" alt="Impact Telemetry Metrics" width="100%" />
+</div>
 
 ---
 
-## 合作与交流
+## `01 //` Flagship Portfolio — Enterprise AI & Data Systems
 
-- **协作方向**：青少年 AI × 海洋素养课堂 ｜ Web 3D 与数字科普定制 ｜ 高校「AI 海客松」企业命题共创 ｜ 多智能体与内容自动化工作流
-- **邮箱**：`1431210962@qq.com`
-- **坐标**：中国 · 青岛 / 湖南
+> Built around one core thesis: **LLMs handle multimodal perception & synthesis; deterministic code owns pricing, math, and safety boundaries.**
+
+| System | Domain & Focus | Engineering Highlights | Access |
+| :--- | :--- | :--- | :--- |
+| **[TidePrice (鲜潮)](https://github.com/liutianbabushuijue-web/TidePrice)** | `Enterprise AI` · `Pricing Oracle` | **Hackbridge × neXus AI Hackathon 2027 (`AI × Business`)**. Hybrid VLM OCR + deterministic unit/IQR pricing engine (`jin`/`kg` invariance, 7-day 4D market median), optical tare audit, `0.1ms` toxic species circuit breaker, and B2B wholesale slip margin auditor (`22/22` tests passing). | *Private Repo · Live Demo Ready* |
+| **[report-to-boss (v2.0)](https://github.com/liutianbabushuijue-web/report-to-boss)** | `AI Agent Skill` · `Decision Intel` | Executive decision-coaching skill for Claude Code / AI Agents. Converts raw updates into 3-part judgments via 4D management translation (*Goal / Progress / Risk / Resource*), strict anti-hallucination guardrails, glossary enforcement, and versioned A/B evaluation. | [Repo ↗](https://github.com/liutianbabushuijue-web/report-to-boss) |
+| **[Ocean Knowledge Hub (`ocean-pool`)](https://github.com/liutianbabushuijue-web/ocean-pool)** | `Data Pipeline` · `AI Curation` | Automated marine research intelligence hub indexing `222+` curated institutional/journal records with rule-based taxonomy, RSS/OPML feeds, and a customized Node 24 + PostgreSQL 17 dual-stage AI scoring engine powering PELAGOS daily briefings. | [Repo ↗](https://github.com/liutianbabushuijue-web/ocean-pool) |
+| **[ai-daily-wechat](https://github.com/liutianbabushuijue-web/ai-daily-wechat)** | `Automation` · `Fail-Safe LLM` | Zero-dependency Python 3.12 + GitHub Actions daily executive briefing pipeline. Enforces strict source grounding, automatic graceful degradation on timeout/quota exhaustion, and fail-safe secret defaults. | [Repo ↗](https://github.com/liutianbabushuijue-web/ai-daily-wechat) |
+
+---
+
+## `02 //` Scientific Web3D & Interactive Platforms
+
+| Platform | Scope | Key Capabilities | Live Link |
+| :--- | :--- | :--- | :--- |
+| **PELAGOS — Global Ocean Atlas** | `Web3D` · `Big Scientific Data` | Browser-native 3D global ocean observatory integrating **1.55M+ NOAA WOA23** temperature-salinity grid points, `145` marine knowledge articles, `294` sea-area search index, `20` illustrated field notes, daily ocean cruise briefings, and a Blender orbital intro. | [pelagos-ocean-atlas.pages.dev ↗](https://pelagos-ocean-atlas.pages.dev) |
+| **Sea Different Nexus** | `Digital Flagship` · `Org Hub` | Official showcase for our 20-member interdisciplinary team (`蓝色青年行动`), featuring R/V 3D exhibition reconstruction (9-camera 4K + 360° panorama), commercial delivery matrices, and UN Ocean Decade archives. | [sea-different-nexus.pages.dev ↗](https://sea-different-nexus.pages.dev) |
+| **Chasing Tides (追潮记) Ecosystem** | `Web3D` · `Mini-Program` · `FastAPI` | Cross-platform marine literacy suite: instant-play Web3D coastal sandbox (`26` spatial audio sets, `24` lossless species cards) + WeChat Mini-Program ([frontend](https://github.com/guanchao-dev/guanchao-miniprogram)) & FastAPI/Qwen backend ([backend](https://github.com/guanchao-dev/guanchao-backend)). | [Play Web3D ↗](https://liutianbabushuijue-web.github.io/haida-paper-coast-play/) |
+| **48H AI Haikeathon** | `Hackathon` · `AI Media` | Delivery portal for Ocean University of China's inaugural 48-hour AI × Ocean maker marathon, featuring full-pipeline narrative trailers, motion graphics, and visual archives. | [haikeathon-ep01.pages.dev ↗](https://haikeathon-ep01.pages.dev) |
+
+---
+
+## `03 //` System Architecture & Engineering Philosophy
+
+<div align="center">
+  <img src="./assets/architecture-pipeline.svg" alt="Deterministic Enterprise AI Pipeline" width="100%" />
+</div>
+
+```toml
+# stack.toml — Production Tooling & Domains
+[ai_and_agents]
+focus      = ["Enterprise AI Workflows", "Multimodal VLM", "Agent Guardrails", "Prompt/Eval Ops"]
+models     = ["Gemini API", "Claude Code Skills", "Qwen (DashScope)", "Deterministic Rule Engines"]
+
+[engineering]
+languages  = ["TypeScript", "JavaScript (Node 24)", "Python 3.12", "SQL"]
+frameworks = ["FastAPI", "SQLAlchemy", "WebGL / Web3D", "WeChat Mini-Program"]
+infra      = ["Cloudflare Pages & Workers", "GitHub Actions CI/CD", "PostgreSQL 17", "MySQL 8.4"]
+
+[domain_edge]
+verticals  = ["Marine Science & NOAA Datasets", "Seafood Supply Chain Pricing", "EdTech & Science IP"]
+```
+
+---
+
+## `04 //` Leadership, Venture & Global Impact
+
+- **Sea Different Action (蓝色青年行动) & Qingdao Shunxi EdTech (Incubating)** — *Founder & Lead*
+  Built and led a **20-member interdisciplinary team** across 5 student organizations at Ocean University of China. Conducted frontline fieldwork in Shanghai Putuo & Weizhou Island (**270+ valid surveys, 300+ participants**), shipping 4 tiered curricula, 3 field handbooks, and B2B/CSR educational deployments.
+- **Global Youth Philanthropy (有斯公益, GYP · COP31 GYCAN)** — *Marine & AI Youth Program Co-Lead*
+  Designed a 9-line operational product map, a 3-week high-school digital ocean expedition course, and an L1–L3 tiered **AI × Ocean** project-based incubation framework.
+- **Deep Blue Voyager (深蓝百万里 · UN Ocean Decade Contribution Action)** — *2026 Science Communication Ambassador*
+  Awarded annual **Ambassador** & **Top Communication Corps** honors; contributed to R/V 3D exhibition reconstruction and spearheaded the inaugural 48H **AI Haikeathon**.
+
+---
+
+<details>
+<summary><b>🇨🇳 中文简历与合作通道 / Chinese Executive Summary (Click to expand)</b></summary>
+
+<br/>
+
+### 你好，我是刘子乐（Zile Liu）
+**AI × 海洋跨界产品与工程主理人 ｜ 「蓝色青年行动」发起人 ｜ 中国海洋大学 2027 届本科（海洋科学中外合作办学）**
+
+长期聚焦 **企业级 AI 工作流、确定性行业定价引擎、Web 3D 科学交互与青年创新生态**，擅长把硬核科学数据与商业痛点转化为可交互、可验证、可商业交付的产品。
+
+- **代表作品**：
+  - **《鲜潮 TidePrice》**：面向海鲜市场与餐饮 B2B 的 AI 核价与账单审计引擎（VLM 识别 + 确定性规则核价 + 毒物 0.1ms 熔断）。
+  - **《蓝色星球 · 海洋图谱》（PELAGOS）**：整合 NOAA WOA23 155 万+ 温盐格点的浏览器端 3D 全球海洋观测站。
+  - **《交付判断》（`report-to-boss` v2.0）**：面向企业汇报场景的防幻觉 AI Agent 决策教练 Skill。
+  - **《追潮记》生态**：含 Web 3D 海岸沙盒、微信小程序与 FastAPI + 通义千问后端。
+- **合作方向**：企业级 AI 与多智能体工作流 ｜ Web 3D 科学交互定制 ｜ 高校「AI 海客松」命题共创 ｜ 青少年 AI × 海洋素养课程
+- **联系邮箱**：`1431210962@qq.com` ｜ **坐标**：中国 · 青岛 / 湖南
+
+</details>
+
+<p align="center">
+  <sub><code>EOF // Crafted by Zile Liu · Ocean × Enterprise AI · 2026</code></sub>
+</p>
