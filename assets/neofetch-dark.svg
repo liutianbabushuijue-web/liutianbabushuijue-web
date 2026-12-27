@@ -70,6 +70,6 @@ text, tspan { white-space: pre; }
 <tspan x="376" y="418" class="hdr">- GitHub</tspan><tspan class="rule"> —————————————————————————————————————————————————</tspan>
 <tspan x="376" y="442" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">6</tspan><tspan class="cc">  |  </tspan><tspan class="key">Contributions</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">62</tspan>
 <tspan x="376" y="462" class="cc">. </tspan><tspan class="key">Stars</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">5</tspan><tspan class="cc">  |  </tspan><tspan class="key">Live Deployments</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">4</tspan>
-<tspan x="376" y="482" class="cc">. </tspan><tspan class="key">Indexed Codebase</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">4.26 MB</tspan> (<tspan class="add">~112,000 lines</tspan>)
+<tspan x="376" y="482" class="cc">. </tspan><tspan class="key">Indexed Codebase</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">4.25 MB</tspan> (<tspan class="add">~111,800 lines</tspan>)
 </text>
 </svg>
